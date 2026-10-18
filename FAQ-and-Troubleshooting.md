@@ -28,14 +28,13 @@ not guaranteed.
 `about:addons` → **Minimum Views Filter** → **Permissions and data** → allow
 X/Twitter and YouTube, then reload the feed.
 
-**Something else looks wrong.**
-[Open an issue](https://github.com/GerardWu100/minimum-views-filter/issues) with
-a screenshot, the page URL type (X Home, YouTube Home, …), and the extension
-version.
-
-## X posts are hidden but Statistics shows no new X entries
-
+**X posts are hidden, but Statistics shows no new X entries.**
 Before 1.15.1, a tab left open while the extension was reloaded or updated kept
 running the old page script. It still hid posts, but it could no longer save
 statistics. Update to 1.15.1 or later, which replaces that old script in open
 tabs by itself. On an older version, reload the X tab.
+
+**Something else looks wrong.**
+[Open an issue](https://github.com/GerardWu100/minimum-views-filter/issues) with
+a screenshot, the page URL type (X Home, YouTube Home, …), and the extension
+version.
