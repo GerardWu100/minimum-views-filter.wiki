@@ -5,11 +5,12 @@ extension storage. It is never synced or uploaded.
 
 | Tab | What it lists |
 |---|---|
-| **Hidden** | The latest 500 hidden items on both sites, with reason |
-| **Kept by high engagement** | The latest 500 X posts the keep rule saved from hiding |
-| **Highlighted** | The latest 500 X posts that met the highlight rule |
+| **Hidden** | The latest 1,000 hidden items on both sites, with reason |
+| **Kept by high engagement** | The latest 1,000 X posts the keep rule saved from hiding |
+| **Highlighted** | The latest 1,000 X posts that met the highlight rule |
 
-Each entry has a link, a short snippet or title, the counts at that moment, the
+Each entry has a link, a short snippet or title, the author (X **@handle** or
+YouTube **channel name**), the counts at that moment, the
 reason, and the time. Hide reasons:
 
 | Reason | Meaning |
@@ -21,6 +22,9 @@ reason, and the time. Hide reasons:
 Totals count **events since reset**, not unique posts. A post that appears again
 after a reload can count again. Kept and highlighted totals can overlap.
 
+- **Export CSV** saves every listed item as one spreadsheet row (outcome, site,
+  author, title, link, reason, counts, events, last seen). **Export JSON** saves
+  the totals and lists exactly as stored. Both files are made on your device.
 - **Reset statistics** clears all totals and lists.
 - **Collect local statistics** (in Settings) pauses new events and keeps history.
 - History never decides what is hidden.
