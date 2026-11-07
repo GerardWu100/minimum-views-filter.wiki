@@ -15,6 +15,8 @@ threshold:
 
 Example with 1,000 views: 11 saves, 21 likes and 2 replies → highlighted.
 With 1 reply (exactly 0.1%) → not highlighted, because the rule is "strictly above".
+A post below the engagement view minimum (default 100 views) is never highlighted,
+however high its ratios; see [[How Filtering Works]].
 
 **Show highlight in feed** hides the edge while Statistics keeps recording these
 posts. Highlighting never rescues a hidden post; the filtering rules decide that.

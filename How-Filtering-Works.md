@@ -14,8 +14,8 @@ When you leave an allowed page, the extension removes all of its marks.
 The first rule that applies decides.
 
 1. **Whitelisted creator** → show. (See [[Whitelists and Sync]].)
-2. **X keep rule** → show, even below the view minimum. All enabled conditions
-   must pass at the same time:
+2. **X keep rule** → show, even below the view minimum. The post needs at least
+   **100 views** (adjustable), and all enabled conditions must pass at the same time:
    - likes ÷ views ≥ 2%
    - bookmarks (saves) ÷ views ≥ 0.5%
    - replies (comments) ÷ views ≥ 0.1%
@@ -36,6 +36,20 @@ visible, unless you turn on **Hide unknown view counts**.
 | 500 | 10 | 3 | 1 | Shown | 2%, 0.6%, 0.2%: all keep conditions pass |
 | 500 | 10 | 3 | 0 | Hidden | Replies 0% fails the keep rule; 500 < 1,000 |
 | 500 | 10 | 2 | 1 | Hidden | Saves 2 ÷ 500 = 0.4% < 0.5% |
+| 10 | 2 | 2 | 1 | Hidden | Ratios are 20%, 20%, 10%, but 10 < 100 views: too few to trust |
+| 100 | 2 | 1 | 1 | Shown | 2%, 1%, 1% with 100 views: the keep rule may apply |
+
+## Why ratios need 100 views
+
+A ratio from a handful of views is mostly luck. With 10 views, each extra like
+moves likes ÷ views by 10 percentage points, so 2 likes reads as 20%, ten times
+the 2% keep threshold. With 100 views, one like moves it by 1 point.
+
+So below **Keep and highlight need enough views** (Settings → Engagement rules,
+default 100, since 1.16.0) high ratios can neither keep nor highlight a post. The
+post is judged by the view minimum alone. The low-likes rule still hides at any
+view count, so this setting only ever hides more. Switch it off to let ratios
+rescue posts at any view count.
 
 YouTube uses only the view minimum and the unknown-count switch.
 

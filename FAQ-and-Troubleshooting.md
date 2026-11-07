@@ -12,7 +12,9 @@ A low-view reply between them was hidden. Update to 1.14.1 or later; see
 **A post with few views is still visible.**
 Likely reasons: its view count is not on the card yet (unknown counts stay
 visible by default); it passed the X keep rule; the author is whitelisted; or you
-are not on an allowed page.
+are not on an allowed page. Before 1.16.0, a post with very few views (for
+example 2 likes on 10 views) could pass the keep rule; it now needs at least 100
+views first.
 
 **Does hiding stop X or YouTube from learning about me?**
 No. The extension only changes what you see. The site may still log that it
