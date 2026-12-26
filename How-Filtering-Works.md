@@ -1,5 +1,13 @@
 # How Filtering Works
 
+## X profile view
+
+In the 1.17.0 build, **Open X profiles on All** is on by default. When you open
+a profile on **Posts**, the extension opens the English profile menu and selects
+**All** once. X may load more posts. You can switch back to **Posts** or choose
+another tab. To keep X’s default, turn off **Open X profiles on All** in
+**Settings** and select **Save**. This works independently of the X Home filter.
+
 ## Where it filters
 
 | Site | Filtered | Never filtered |
